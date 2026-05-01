@@ -1,0 +1,427 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+<link
+      href="https://cdn.jsdelivr.net/npm/remixicon@4.3.0/fonts/remixicon.css"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"
+    />
+
+    <link rel="stylesheet" href="car-rental.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="nav_header">
+                <div class="nav_logo">
+                    <a href="#">RENTAL</a>
+                </div>
+                <div class="nav_menu_btn" id="menu-btn">
+                     <i class="ri-menu-line"></i>
+                </div>
+            </div>
+            <ul class="nav_link" id="link">
+                <li><a href="#Home">Home</a></li>
+                <li><a href="#About">About</a></li>
+                <li><a href="#Services">Services</a></li>
+                <li><a href="#Contact">Contact</a></li>
+            </ul>
+            <div class="nav_btn">
+                <button class="btn">Get Started</button>
+            </div>
+        </nav>
+        <div class="header_container" id="home">
+            <h1>PREMIUM CAR RENTAL</h1>
+            <form action="/">
+                <div class="input_group">
+                    <label for="location">Pick up & Return location</label>
+                    <input type="text" name="location" id="location" placeholder="Dallas, Texas">
+                </div>
+
+                 <div class="input_group">
+                    <label for="start">Start</label>
+                    <input type="text" name="start" id="start" placeholder="march 1, 12:00 PM">
+                </div>
+
+                 <div class="input_group">
+                    <label for="stop">Stop</label>
+                    <input type="text" name="stop" id="stop" placeholder="march 2, 12:00 AM">
+                </div>
+                <button class="btn">
+                    <i class="ri-search-line"></i>
+                </button>
+            </form>
+            <img src="image/image copy.png" alt="header image">
+            </div>
+            <a href="#about" class="scroll_down">
+                <i class="ri-arrow-down-s-line"></i>
+            </a>
+    </header>
+
+    <section class="section_container range_container" id="about">
+        <h2 class="section_header">WIDE RANGE OF VEHICLES</h2>
+        <div class="range_grid">
+            <div class="range_card">
+                <img src="image/image copy 2.png" alt="range"/>
+                <div class="range_details">
+                    <h4>CARS</h4>
+                    <a href="#"><i class="ri-arrow-right-line"></i></a>
+                </div>
+            </div>
+
+            <div class="range_card">
+                <img src="image/image copy 3.png" alt="range"/>
+                <div class="range_details">
+                    <h4>SUVS</h4>
+                    <a href="#"><i class="ri-arrow-right-line"></i></a>
+                </div>
+            </div>
+
+            <div class="range_card">
+                <img src="image/image copy 4.png" alt="range"/>
+                <div class="range_details">
+                    <h4>VAN</h4>
+                    <a href="#"><i class="ri-arrow-right-line"></i></a>
+                </div>
+            </div>
+
+            <div class="range_card">
+                <img src="image/image copy 5.png" alt="range"/>
+                <div class="range_details">
+                    <h4>ELECTRIC</h4>
+                    <a href="#"><i class="ri-arrow-right-line"></i></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section_container location_container" id="rent">
+        <div class="location_image">
+            <img src="image/image copy 6.png" alt="location">
+        </div>
+        <div class="location_content">
+            <h2  class="section_header">FIND CAR IN YOUR LOCATIONS</h2>
+            <p>
+                Discover the perfect vehicle tailored to your needs, wherever you are.
+          Our 'Find Car in Your Locations' feature allows you to effortlessly
+          search and select from our premium fleet available near you. Whether
+          you're looking for a luxury sedan, a spacious SUV, or a sporty
+          convertible, our easy-to-use tool ensures you find the ideal car for
+          your journey. Simply enter your location, and let us connect you with
+          top-tier vehicles ready for rental.
+            </p>
+            <div class="location_btn">
+                <button class="btn">Find a Location</button>
+            </div>
+        </div>
+    </section>
+
+     <section class="select__container" id="ride">
+      <h2 class="section_header">PICK YOUR DREAM CAR TODAY</h2>
+      <!-- Slider main container -->
+      <div class="swiper">
+        <!-- Additional required wrapper -->
+        <div class="swiper-wrapper">
+          <!-- Slides -->
+          <div class="swiper-slide">
+            <div class="select__card">
+              <img src="image/image copy 8.png" alt="select" />
+              <div class="select__info">
+                <div class="select__info__card">
+                  <span><i class="ri-speed-up-line"></i></span>
+                  <h4>200 <span>km/h</span></h4>
+                </div>
+                <div class="select__info__card">
+                  <span><i class="ri-settings-5-line"></i></span>
+                  <h4>6 <span>speed</span></h4>
+                </div>
+                <div class="select__info__card">
+                  <span><i class="ri-roadster-line"></i></span>
+                  <h4>5 <span>seats</span></h4>
+                </div>
+                <div class="select__info__card">
+                  <span><i class="ri-signpost-line"></i></span>
+                  <h4>15 <span>mileage</span></h4>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="swiper-slide">
+            <div class="select__card">
+              <img src="image/image copy 9.png" alt="select" />
+              <div class="select__info">
+                <div class="select__info__card">
+                  <span><i class="ri-speed-up-line"></i></span>
+                  <h4>215 <span>km/h</span></h4>
+                </div>
+                <div class="select__info__card">
+                  <span><i class="ri-settings-5-line"></i></span>
+                  <h4>6 <span>speed</span></h4>
+                </div>
+                <div class="select__info__card">
+                  <span><i class="ri-roadster-line"></i></span>
+                  <h4>5 <span>seats</span></h4>
+                </div>
+                <div class="select__info__card">
+                  <span><i class="ri-signpost-line"></i></span>
+                  <h4>16 <span>mileage</span></h4>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="swiper-slide">
+            <div class="select__card">
+              <img src="image/image copy 16.png" alt="select" />
+              <div class="select__info">
+                <div class="select__info__card">
+                  <span><i class="ri-speed-up-line"></i></span>
+                  <h4>215 <span>km/h</span></h4>
+                </div>
+                <div class="select__info__card">
+                  <span><i class="ri-settings-5-line"></i></span>
+                  <h4>6 <span>speed</span></h4>
+                </div>
+                <div class="select__info__card">
+                  <span><i class="ri-roadster-line"></i></span>
+                  <h4>5 <span>seats</span></h4>
+                </div>
+                <div class="select__info__card">
+                  <span><i class="ri-signpost-line"></i></span>
+                  <h4>16 <span>mileage</span></h4>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="swiper-slide">
+            <div class="select__card">
+              <img src="image/image copy 17.png" alt="select" />
+              <div class="select__info">
+                <div class="select__info__card">
+                  <span><i class="ri-speed-up-line"></i></span>
+                  <h4>215 <span>km/h</span></h4>
+                </div>
+                <div class="select__info__card">
+                  <span><i class="ri-settings-5-line"></i></span>
+                  <h4>6 <span>speed</span></h4>
+                </div>
+                <div class="select__info__card">
+                  <span><i class="ri-roadster-line"></i></span>
+                  <h4>5 <span>seats</span></h4>
+                </div>
+                <div class="select__info__card">
+                  <span><i class="ri-signpost-line"></i></span>
+                  <h4>16 <span>mileage</span></h4>
+                </div>
+              </div>
+            </div>
+          </div>
+          
+         
+          <div class="swiper-slide">
+            <div class="select__card">
+              <img src="image/image copy 10.png" alt="select" />
+              <div class="select__info">
+                <div class="select__info__card">
+                  <span><i class="ri-speed-up-line"></i></span>
+                  <h4>254 <span>km/h</span></h4>
+                </div>
+                <div class="select__info__card">
+                  <span><i class="ri-settings-5-line"></i></span>
+                  <h4>6 <span>speed</span></h4>
+                </div>
+                <div class="select__info__card">
+                  <span><i class="ri-roadster-line"></i></span>
+                  <h4>5 <span>seats</span></h4>
+                </div>
+                <div class="select__info__card">
+                  <span><i class="ri-signpost-line"></i></span>
+                  <h4>10 <span>mileage</span></h4>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <form action="/" class="select__form">
+        <div class="select__price">
+          <span><i class="ri-price-tag-3-line"></i></span>
+          <div><span id="select-price">225</span> /day</div>
+        </div>
+        <div class="select__btns">
+          <button class="btn">View Details</button>
+          <button class="btn">Rent Now</button>
+        </div>
+      </form>
+      </section >
+
+     <section class="section__container story__container">
+      <h2 class="section_header">STORIES BEHIND THE WHEEL</h2>
+      <div class="story__grid">
+        <div class="story__card">
+          <div class="story__date">
+            <span>12</span>
+            <div>
+              <p>January</p>
+              <p>2024</p>
+            </div>
+          </div>
+          <h4>Adventures on the Open Road</h4>
+          <p>
+            Join us as we dive into the exhilarating stories of travelers who
+            embarked on unforgettable journeys with PREMIUM CAR RENTAL.
+          </p>
+          <img src="image/image copy 13.png" alt="story" />
+        </div>
+        <div class="story__card">
+          <div class="story__date">
+            <span>04</span>
+            <div>
+              <p>March</p>
+              <p>2024</p>
+            </div>
+          </div>
+          <h4>Luxury and Comfort: Experiences</h4>
+          <p>
+            In this series, we highlight the luxurious touches, unparalleled
+            comfort, and exceptional service that make every ride.
+          </p>
+          <img src="image/image copy 14.png" alt="story" />
+        </div>
+        <div class="story__card">
+          <div class="story__date">
+            <span>18</span>
+            <div>
+              <p>June</p>
+              <p>2024</p>
+            </div>
+          </div>
+          <h4>Cars that Adapt to Your Lifestyle</h4>
+          <p>
+            Read about how our versatile vehicles have seamlessly integrated
+            into the lives of professionals and families alike.
+          </p>
+          <img src="image/image copy 15.png" alt="story" />
+        </div>
+      </div>
+    </section>
+
+    <section class="banner__container">
+      <div class="banner__wrapper">
+
+        <img src="image/image copy 18.png" alt="banner">
+        <img src="image/image copy 19.png" alt="banner">
+        <img src="image/image copy 20.png" alt="banner">
+        <img src="image/image copy 21.png" alt="banner">
+        <img src="image/image copy 22.png" alt="banner">
+        <img src="image/image copy 23.png" alt="banner">
+        <img src="image/image copy 24.png" alt="banner">
+        <img src="image/image copy 25.png" alt="banner">
+        <img src="image/image copy 26.png" alt="banner">
+        <img src="image/image copy 27.png" alt="banner">
+      </div>
+    </section>
+
+    <section class="download">
+      <div class="scetion__container download_container">
+        <div class="download_content">
+          <h2 class="section_header">PREMIUM CAR RENTAL</h2>
+          <div class="download_links">
+            <a href="#">
+              <img src="image/image copy 28.png" alt="apple">
+            </a>
+            <a href="#">
+              <img src="image/image copy 29.png" alt="google">
+            </a>
+       </div>
+        </div>
+        <div class="download_image">
+          <img src="image/image copy 30.png" alt="download">
+        </div>
+      </div>
+    </section>
+
+
+<section class="news" id="content">
+  <div class="section_container news_container">
+    <h2 class="section_header">Stay up to date on all the latest news.</h2>
+    <form action="/">
+      <input type="text" placeholder="Your Email">
+      <button class="btn">
+        <i class="ri-send-plane-fill"></i>
+      </button>
+    </form>
+  </div>
+</section>
+
+<footer>
+  <div class="section_container footer_container">
+    <div class="footer_col">
+      <h4>Resources</h4>
+      <ul class="footer_links">
+        <li><a href="#">Installation Manual</a></li>
+        <li><a href="#">Release Note</a></li>
+        <li><a href="#"></a>Community Help</li>
+      </ul>
+    </div>
+
+
+    <div class="footer_col">
+      <h4>Company</h4>
+      <ul class="footer_links">
+        <li><a href="#">About Us</a></li>
+        <li><a href="#">career</a></li>
+        <li><a href="#">Press</a></li>
+        <li><a href="#"></a>Support</li>
+      </ul>
+    </div>
+
+   
+    <div class="footer_col">
+      <h4>Product</h4>
+      <ul class="footer_links">
+        <li><a href="#">Demo</a></li>
+        <li><a href="#">Security</a></li>
+        <li><a href="#">FAQ</a></li>
+        <li><a href="#"></a>Features</li>
+      </ul>
+    </div>
+
+     <div class="footer_col">
+      <h4>Follow Us</h4>
+      <ul class="footer_socials">
+        <li>
+          <a href="#"><i class="ri-facebook-fill"></i></a>
+        </li>
+
+         <li>
+          <a href="#"><i class="ri-twitter-fill"></i></a>
+        </li>
+
+         <li>
+          <a href="#"><i class="ri-linkedin-fill"></i></a>
+        </li>
+        
+      </ul>
+    </div>
+  </div>
+
+<div class="footer_bar">
+   Copyright © 2024 Web Design Mastery. All rights reserved.
+</div>
+</footer>
+
+
+  <script src="https://unpkg.com/scrollreveal"></script>
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+<script src="car-rental.js"></script>
+</body>
+</html>
